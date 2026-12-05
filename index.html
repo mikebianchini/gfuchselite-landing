@@ -53,6 +53,9 @@ h1,p{text-shadow:0 2px 18px rgba(0,0,0,.6)}
 @media (hover:hover){#open-signin:hover{transform:translateY(-1px)}}
 #open-signin:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){#open-signin{animation:none;box-shadow:0 0 24px rgba(213,255,95,.35)}}
+
+/* Rule: no iOS zoom when typing. Every text field stays at 16px or larger. */
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),textarea,select{font-size:max(16px,1em)}
 </style>
 </head>
 <body>
