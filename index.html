@@ -56,6 +56,11 @@ h1,p{text-shadow:0 2px 18px rgba(0,0,0,.6)}
 
 /* Rule: no iOS zoom when typing. Every text field stays at 16px or larger. */
 input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),textarea,select{font-size:max(16px,1em)}
+
+/* Footer: legal links for carrier review */
+.foot{position:fixed;left:0;right:0;bottom:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:14px}
+.foot a{color:var(--mist);text-decoration:underline;text-underline-offset:3px;padding:10px 6px;display:inline-block}
+.foot a:focus-visible{outline:3px solid var(--volt);outline-offset:3px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -66,6 +71,7 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),
   <p>Check back soon.</p>
   <a class="btn" id="open-signin" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a>
 </main>
+<footer class="foot"><a href="/sms.html">Text message terms &amp; privacy</a></footer>
 
 
 </body>
