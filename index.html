@@ -21,7 +21,7 @@ main{max-width:560px}
 h1{font-weight:800;font-size:clamp(30px,7vw,48px);line-height:1.1;letter-spacing:-.02em;margin-bottom:14px}
 h1 span{color:var(--volt)}
 p{color:var(--mist);font-size:18px;margin-bottom:36px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 28px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#F4F8FA;font:800 16px/1 inherit;font-family:inherit;cursor:pointer}
+.btn{transition:transform .2s;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 28px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#F4F8FA;font:800 16px/1 inherit;font-family:inherit;cursor:pointer}
 .btn.primary{background:var(--volt);color:#010101;border:0;width:100%}
 .btn:focus-visible,input:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
 dialog{margin:auto;width:min(420px,calc(100vw - 32px));background:var(--card);color:#F4F8FA;border:1px solid var(--line);border-radius:20px;padding:28px;text-align:left}
@@ -46,6 +46,13 @@ main{position:relative}
 h1,p{text-shadow:0 2px 18px rgba(0,0,0,.6)}
 .btn:not(.primary){background:rgba(11,15,20,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.28)}
 @media (prefers-reduced-motion:reduce){.bg-photo,.bg-field{animation:none}}
+
+/* Athlete sign in: solid volt with a pulsing volt ring */
+#open-signin{position:relative;background:var(--volt);color:#010101;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:none;box-shadow:0 0 0 0 rgba(213,255,95,.7);animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(213,255,95,.65),0 0 24px rgba(213,255,95,.35)}70%{box-shadow:0 0 0 18px rgba(213,255,95,0),0 0 24px rgba(213,255,95,.35)}100%{box-shadow:0 0 0 0 rgba(213,255,95,0),0 0 24px rgba(213,255,95,.35)}}
+@media (hover:hover){#open-signin:hover{transform:translateY(-1px)}}
+#open-signin:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){#open-signin{animation:none;box-shadow:0 0 24px rgba(213,255,95,.35)}}
 </style>
 </head>
 <body>
