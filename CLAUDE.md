@@ -2,7 +2,7 @@
 
 Public site for www.gfuchselite.com (GitHub Pages, deploys from `main`, `CNAME` = www.gfuchselite.com). The coaching app is a separate repo (`mikebianchini/Gfuchselite`, app.gfuchselite.com).
 
-- Right now `index.html` is a temporary "coming soon" page with an athlete sign-in (recap code -> https://recap.gfuchselite.com/<code>). The full landing page is saved on branch `full-landing-page`.
+- Right now `index.html` is a temporary "coming soon" page with an "Athlete sign in" button that links to https://app.gfuchselite.com/?athlete=1 (the app's magic-link sign-in, approved athletes only). Recap links still open directly at recap.gfuchselite.com/<code>. The full landing page is saved on branch `full-landing-page`.
 - Ship straight to `main`, then confirm the "pages build and deployment" run succeeded.
 
 ## Rules

@@ -21,7 +21,7 @@ main{max-width:560px}
 h1{font-weight:800;font-size:clamp(30px,7vw,48px);line-height:1.1;letter-spacing:-.02em;margin-bottom:14px}
 h1 span{color:var(--volt)}
 p{color:var(--mist);font-size:18px;margin-bottom:36px}
-.btn{transition:transform .2s;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 28px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#F4F8FA;font-family:inherit;font-weight:800;font-size:16px;line-height:1;cursor:pointer}
+.btn{text-decoration:none;transition:transform .2s;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 28px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#F4F8FA;font-family:inherit;font-weight:800;font-size:16px;line-height:1;cursor:pointer}
 .btn.primary{background:var(--volt);color:#010101;border:0;width:100%}
 .btn:focus-visible,input:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
 dialog{margin:auto;width:min(420px,calc(100vw - 32px));background:var(--card);color:#F4F8FA;border:1px solid var(--line);border-radius:20px;padding:28px;text-align:left}
@@ -64,35 +64,9 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),
   <img class="logo" src="assets/logos/fuchs-elite-full-logo.svg" alt="Gina Fuchs Elite Fastpitch">
   <h1>We're working on becoming <span>Elite!</span></h1>
   <p>Check back soon.</p>
-  <button class="btn" type="button" id="open-signin">Athlete sign in</button>
+  <a class="btn" id="open-signin" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a>
 </main>
 
-<dialog id="signin">
-  <button class="x" type="button" id="close-signin" aria-label="Close">&times;</button>
-  <h2>Athlete sign in</h2>
-  <p>Enter the private recap code Gina gave you to see your notes, videos and session history.</p>
-  <form id="codeform" novalidate>
-    <label for="code">Recap code<input id="code" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your code"></label>
-    <button class="btn primary" type="submit">Open my recap</button>
-    <p class="fine" id="codeerr" role="alert" hidden>Enter the code Gina sent you.</p>
-    <p class="fine">Don't have a code? Ask Gina after your session.</p>
-  </form>
-</dialog>
 
-<script>
-(function(){
-  var RECAP_BASE='https://recap.gfuchselite.com/';
-  var dlg=document.getElementById('signin'), code=document.getElementById('code');
-  document.getElementById('open-signin').onclick=function(){ dlg.showModal(); code.focus(); };
-  document.getElementById('close-signin').onclick=function(){ dlg.close(); };
-  dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
-  document.getElementById('codeform').addEventListener('submit',function(e){
-    e.preventDefault();
-    var c=code.value.trim().replace(/[^A-Za-z0-9_-]/g,'');
-    if(!c){ document.getElementById('codeerr').hidden=false; return; }
-    location.href=RECAP_BASE+encodeURIComponent(c);
-  });
-})();
-</script>
 </body>
 </html>
