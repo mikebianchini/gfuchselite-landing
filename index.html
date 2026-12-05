@@ -32,9 +32,24 @@ label{display:block;font-weight:800;font-size:14px;margin-bottom:16px}
 input{display:block;width:100%;margin-top:8px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--ink);color:#F4F8FA;font:500 17px inherit;font-family:inherit}
 .x{position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;background:none;color:var(--mist);font-size:28px;cursor:pointer}
 .fine{font-size:13px;color:var(--mist);margin:12px 0 0}
+
+/* Background: night-game depth. Photo far back, volt field grid in perspective, light glow, dark vignette so text stays crisp. */
+body{position:relative;overflow:hidden;isolation:isolate}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-photo{position:absolute;inset:-4%;background:url(assets/images/fastpitch-hitter.jpg) 50% 30%/cover;filter:grayscale(.6) brightness(.55) contrast(1.1);opacity:.45;animation:drift 24s ease-in-out infinite alternate}
+.bg-glow{position:absolute;left:50%;top:38%;width:130vmax;height:130vmax;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(213,255,95,.20),rgba(213,255,95,.06) 45%,transparent 70%)}
+.bg-field{position:absolute;left:-50%;right:-50%;bottom:-10%;height:60%;transform-origin:50% 0;transform:perspective(420px) rotateX(62deg);background-image:linear-gradient(rgba(213,255,95,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(213,255,95,.35) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 35%,#000);mask-image:linear-gradient(to bottom,transparent,#000 35%,#000);animation:run 3s linear infinite}
+.bg-vignette{position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 45%,rgba(11,15,20,.82),rgba(11,15,20,.55) 60%,rgba(11,15,20,.92) 100%),linear-gradient(to bottom,rgba(11,15,20,.6),transparent 30%)}
+@keyframes drift{from{transform:scale(1) translate(0,0)}to{transform:scale(1.08) translate(-1.5%,1%)}}
+@keyframes run{to{background-position:0 64px,0 0}}
+main{position:relative}
+h1,p{text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.btn:not(.primary){background:rgba(11,15,20,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.28)}
+@media (prefers-reduced-motion:reduce){.bg-photo,.bg-field{animation:none}}
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><div class="bg-photo"></div><div class="bg-glow"></div><div class="bg-field"></div><div class="bg-vignette"></div></div>
 <main>
   <img class="logo" src="assets/logos/fuchs-elite-full-logo.svg" alt="Gina Fuchs Elite Fastpitch">
   <h1>We're working on becoming <span>Elite!</span></h1>
