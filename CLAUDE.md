@@ -2,7 +2,8 @@
 
 Public site for www.gfuchselite.com (GitHub Pages, deploys from `main`, `CNAME` = www.gfuchselite.com). The coaching app is a separate repo (`mikebianchini/Gfuchselite`, app.gfuchselite.com).
 
-- Right now `index.html` is a temporary "coming soon" page with an "Athlete sign in" button that links to https://app.gfuchselite.com/?athlete=1 (the app's magic-link sign-in, approved athletes only). Recap links still open directly at recap.gfuchselite.com/<code>. The full landing page is saved on branch `full-landing-page`.
+- `index.html` is the full landing page (Dec 5 2026, for Twilio A2P carrier review): what Gina offers, who it's for, Pittsburgh area, call/text/email links (gina@gfuchselite.com, (412) 420-9160), and links to `sms.html` (text message terms & privacy). **No booking or contact form** (Mike's call). "Athlete sign in" links to https://app.gfuchselite.com/?athlete=1. The old "coming soon" page is in git history (commit 2873f89).
+- Keep the site public, with no login wall, and keep the business name, use case and the `sms.html` link consistent with the Twilio brand/campaign registration (legal name GINA FUCHS ELITE FASTPITCH).
 - Ship straight to `main`, then confirm the "pages build and deployment" run succeeded.
 
 ## Rules
