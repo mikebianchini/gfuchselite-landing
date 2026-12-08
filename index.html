@@ -39,7 +39,8 @@ h2{font-size:clamp(28px,4.2vw,52px);font-weight:800;line-height:1.02;letter-spac
 .skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--volt);color:var(--obsidian);font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none}
 .skip:focus{top:12px}
 #bar{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--volt);transform-origin:0 50%;transform:scaleX(0);z-index:50}
-header{position:sticky;top:0;z-index:40;background:rgba(1,1,1,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:40;margin-bottom:-64px;background:linear-gradient(180deg,rgba(1,1,1,.78),rgba(1,1,1,0));transition:background .35s,box-shadow .35s}
+header.solid{background:rgba(1,1,1,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;height:64px}
 header .logo{height:34px;filter:invert(1)}
 header .wrap>a:first-child{display:inline-flex;align-items:center;min-height:44px}
@@ -316,11 +317,12 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   })(stmt,false);
 
   // scroll loop
-  var bar=$('#bar'), hbg=$('#herobg'), pars=$$('[data-par]'), ticking=false;
+  var hdr=$('header'), bar=$('#bar'), hbg=$('#herobg'), pars=$$('[data-par]'), ticking=false;
   function frame(){
     ticking=false;
     var y=scrollY, h=document.documentElement.scrollHeight-innerHeight;
     bar.style.transform='scaleX('+(h>0?y/h:0)+')';
+    hdr.classList.toggle('solid', y>innerHeight*.6);
     if(!reduce){
       if(y<innerHeight*1.2) hbg.style.transform='translate3d(0,'+(y*.25)+'px,0) scale('+(1+y/4000)+')';
       pars.forEach(function(im){
