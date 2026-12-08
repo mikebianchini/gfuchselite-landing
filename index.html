@@ -135,6 +135,8 @@ h1 .v{color:var(--volt)}
 .meetgrid .pic img,.teampic img{inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .meetgrid .pic img{object-position:30% 0%}
 .teampic{margin-top:32px;border-radius:28px;overflow:hidden;aspect-ratio:16/9;border:1px solid var(--line)}
+.portal{padding:clamp(72px,11vw,140px) 0;border-top:1px solid var(--line)}
+.portal .lead{max-width:56ch}
 .where{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
 .where .fine{margin-top:16px}
 .closed .pic{border-radius:28px;overflow:hidden;aspect-ratio:16/10;border:1px solid var(--line)}
@@ -187,7 +189,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
 <header><div class="wrap">
   <a href="#main" aria-label="Gina Fuchs Elite Fastpitch, home"><img class="logo" src="assets/logos/fuchs-elite-full-logo.svg" alt="Gina Fuchs Elite"></a>
   <nav>
-    <a class="l" href="#train">Train</a>
+    <a class="l" href="#train">Train</a><a class="l" href="#portal">Athlete portal</a>
     <a class="btn sm ghost" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a>
   </nav>
 </div></header>
@@ -259,6 +261,22 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <figure class="rv d2"><img src="assets/images/gina-s3.jpg" alt="Gina talking through a drill with a player" loading="lazy"></figure>
     <figure class="rv d3"><img src="assets/images/gina-s4.jpg" alt="Gina loaded and ready to swing" loading="lazy"></figure>
   </div>
+</div></section>
+
+<section class="portal" id="portal"><div class="wrap">
+  <div class="rv">
+    <div class="eyebrow">Athlete portal</div>
+    <h2>Stay in the game between sessions.</h2>
+    <p class="lead">Every athlete gets a private portal. Everything from training lives in one place, so the work keeps going after you leave the field.</p>
+  </div>
+  <div class="steps">
+    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, plus video clips to review.</p></div>
+    <div class="step rv d1"><span class="glow"></span><h3>Your schedule</h3><p>See upcoming and past sessions. Book, cancel or reschedule right from your phone.</p></div>
+    <div class="step rv d2"><span class="glow"></span><h3>Message Gina</h3><p>Ask a question or send an update. The whole conversation stays in one thread.</p></div>
+    <div class="step rv d3"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due and pull up receipts whenever you need them.</p></div>
+  </div>
+  <div class="cta rv" style="margin-top:32px;animation:none"><a class="btn mag" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></div>
+  <p class="fine rv" style="margin-top:14px">For current athletes and their parents. Enter the email Gina has on file and you'll get a private sign-in link. No password.</p>
 </div></section>
 
 <section class="where"><div class="wrap rv">
