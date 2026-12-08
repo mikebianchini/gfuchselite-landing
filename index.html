@@ -136,6 +136,12 @@ h1 .v{color:var(--volt)}
 .meetgrid .pic img{object-position:30% 0%}
 .teampic{margin-top:32px;border-radius:28px;overflow:hidden;aspect-ratio:16/9;border:1px solid var(--line)}
 .portal{padding:clamp(72px,11vw,140px) 0;border-top:1px solid var(--line)}
+.phones{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:36px -16px 8px;padding:8px 16px 18px;-webkit-overflow-scrolling:touch}
+.phones figure{flex:0 0 min(68vw,280px);margin:0;scroll-snap-align:center}
+@media(min-width:860px){.phones{overflow:visible;margin:48px 0 8px;padding:0;justify-content:center;gap:32px}.phones figure{flex:0 1 280px}.phones figure:nth-child(2){margin-top:-28px}}
+.phone{border-radius:38px;padding:8px;background:linear-gradient(160deg,#2a3340,#0b0f14);border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.phone img{display:block;width:100%;height:auto;border-radius:30px;aspect-ratio:402/874;object-fit:cover;object-position:top}
+.phones figcaption{margin-top:14px;text-align:center;color:var(--mist);font-size:14px;font-weight:700}
 .portal .lead{max-width:56ch}
 .where{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
 .where .fine{margin-top:16px}
@@ -269,6 +275,12 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <h2>Stay in the game between sessions.</h2>
     <p class="lead">Every athlete gets a private portal. Everything from training lives in one place, so the work keeps going after you leave the field.</p>
   </div>
+  <div class="phones rv">
+    <figure><div class="phone"><img src="assets/portal/hub.jpg" alt="Athlete portal Hub showing a greeting, the next session and upcoming sessions with reschedule and cancel buttons" width="640" height="1391" loading="lazy"></div><figcaption>Your Hub</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/recap.jpg" alt="A session recap showing homework, coach's notes and the warm up routine" width="640" height="1391" loading="lazy"></div><figcaption>Session recaps</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/messages.jpg" alt="A message conversation between an athlete and Coach Gina" width="640" height="1391" loading="lazy"></div><figcaption>Message Gina</figcaption></figure>
+  </div>
+  <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
   <div class="steps">
     <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, plus video clips to review.</p></div>
     <div class="step rv d1"><span class="glow"></span><h3>Your schedule</h3><p>See upcoming and past sessions. Book, cancel or reschedule right from your phone.</p></div>
