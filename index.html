@@ -74,6 +74,11 @@ h1 .v{color:var(--volt)}
 .hero p.lead{margin-bottom:30px;animation:fade 1s .5s var(--ease) both}
 .cta{display:flex;gap:12px;flex-wrap:wrap;animation:fade 1s .65s var(--ease) both}
 @keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+/* headline depth */
+.hero h1{text-shadow:0 1px 0 rgba(255,255,255,.25),0 3px 0 rgba(0,0,0,.45),0 6px 10px rgba(0,0,0,.4)}
+.hero h1 .v{text-shadow:0 1px 0 #f2ffc4,0 3px 0 #6f8f12,0 5px 0 rgba(40,55,5,.7),0 7px 10px rgba(0,0,0,.45)}
+.hero h1 .ln{padding:.04em .12em .26em 0;margin-bottom:-.16em}
+@media(prefers-contrast:more){.hero h1,.hero h1 .v{text-shadow:none}}
 /* mobile hero polish */
 @media(max-width:819px){
  .hero .wrap{padding-top:120px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
