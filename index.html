@@ -74,11 +74,14 @@ h1 .v{color:var(--volt)}
 .hero p.lead{margin-bottom:30px;animation:fade 1s .5s var(--ease) both}
 .cta{display:flex;gap:12px;flex-wrap:wrap;animation:fade 1s .65s var(--ease) both}
 @keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-/* headline depth */
-.hero h1{text-shadow:0 1px 0 rgba(255,255,255,.25),0 3px 0 rgba(0,0,0,.45),0 6px 10px rgba(0,0,0,.4)}
-.hero h1 .v{text-shadow:0 1px 0 #f2ffc4,0 3px 0 #6f8f12,0 5px 0 rgba(40,55,5,.7),0 7px 10px rgba(0,0,0,.45)}
+/* headline depth + gradient */
+.hero h1 .ln>span:not(.v){background:linear-gradient(180deg,#fff 10%,#c9dbe6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.hero h1 .v{-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;background-image:linear-gradient(180deg,#f4ffc2 0%,#D5FF5F 45%,#9fcf22 100%)}
+.hero h1 .ln>span:not(.v){filter:drop-shadow(0 3px 0 rgba(0,0,0,.45)) drop-shadow(0 6px 8px rgba(0,0,0,.4))}
+.hero h1 .v{filter:drop-shadow(0 3px 0 #5f7d0e)}
 .hero h1 .ln{padding:.04em .12em .26em 0;margin-bottom:-.16em}
-@media(prefers-contrast:more){.hero h1,.hero h1 .v{text-shadow:none}}
+.hero h1 .ln>span{padding:0 .06em .2em 0;margin-bottom:-.2em}
+@media(forced-colors:active){.hero h1 .ln>span:not(.v),.hero h1 .v{background:none;-webkit-text-fill-color:currentColor;filter:none}}
 /* mobile hero polish */
 @media(max-width:819px){
  .hero .wrap{padding-top:120px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
@@ -226,7 +229,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <div class="eyebrow">Gina Fuchs Elite Fastpitch</div>
     <h1 aria-label="Train like it's game day.">
       <span class="ln"><span>Train like</span></span>
-      <span class="ln"><span>it&rsquo;s <span class="v">game</span></span></span>
+      <span class="ln"><span>it&rsquo;s</span> <span class="v">game</span></span>
       <span class="ln"><span class="v">day.</span></span>
     </h1>
     <p class="lead">Private fastpitch softball training in Pittsburgh for players ages 10 to 22. Real reps, honest coaching, and a plan built around you.</p>
