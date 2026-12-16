@@ -39,15 +39,18 @@ h2{font-size:clamp(28px,4.2vw,52px);font-weight:800;line-height:1.02;letter-spac
 .skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--volt);color:var(--obsidian);font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none}
 .skip:focus{top:12px}
 #bar{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--volt);transform-origin:0 50%;transform:scaleX(0);z-index:50}
-header{position:sticky;top:0;z-index:40;margin-bottom:-64px;background:linear-gradient(180deg,rgba(1,1,1,.78),rgba(1,1,1,0));transition:background .35s,box-shadow .35s}
+header{position:sticky;top:0;z-index:40;margin-bottom:-72px;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(180deg,rgba(1,1,1,.88),rgba(1,1,1,0));transition:background .35s,box-shadow .35s}
 header.solid{background:rgba(1,1,1,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
-header .wrap{display:flex;align-items:center;gap:14px;height:64px}
-header .logo{height:34px;filter:invert(1)}
+header .wrap{display:flex;align-items:center;gap:14px;height:72px}
+header .logo{height:42px;filter:invert(1)}
 header .wrap>a:first-child{display:inline-flex;align-items:center;min-height:44px}
 nav{margin-left:auto;display:flex;align-items:center;gap:6px}
 nav a.l{display:none;align-items:center;min-height:44px;text-decoration:none;color:var(--mist);font-weight:700;font-size:14px;padding:0 12px;border-radius:999px}
 nav a.l:hover{color:var(--paper);background:rgba(255,255,255,.08)}
 @media(min-width:820px){nav a.l{display:inline-flex}}
+header nav .btn.ghost{background:var(--paper);color:var(--obsidian);border-color:var(--paper);font-weight:800;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+header nav .btn.ghost:hover{background:var(--volt);border-color:var(--volt);box-shadow:0 6px 24px rgba(213,255,95,.3)}
+@media(max-width:520px){header .wrap{padding-top:4px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--volt);color:var(--obsidian);font:800 16px/1 inherit;font-family:inherit;padding:16px 28px;border-radius:999px;text-decoration:none;min-height:50px;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .2s;will-change:transform}
 @media(hover:hover) and (pointer:fine){.btn:hover{box-shadow:0 10px 40px rgba(213,255,95,.35)}}
 .btn.sm{padding:12px 18px;min-height:44px;font-size:14px}
