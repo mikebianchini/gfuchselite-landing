@@ -48,9 +48,9 @@ nav{margin-left:auto;display:flex;align-items:center;gap:6px}
 nav a.l{display:none;align-items:center;min-height:44px;text-decoration:none;color:var(--mist);font-weight:700;font-size:14px;padding:0 12px;border-radius:999px}
 nav a.l:hover{color:var(--paper);background:rgba(255,255,255,.08)}
 @media(min-width:820px){nav a.l{display:inline-flex}}
-header nav .btn.ghost{background:var(--paper);color:var(--obsidian);border-color:var(--paper);font-weight:800;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+header nav .btn.ghost{min-height:38px;padding:0 16px;font-size:13.5px;background:var(--paper);color:var(--obsidian);border-color:var(--paper);font-weight:800;box-shadow:0 4px 18px rgba(0,0,0,.35)}
 header nav .btn.ghost:hover{background:var(--volt);border-color:var(--volt);box-shadow:0 6px 24px rgba(213,255,95,.3)}
-@media(max-width:520px){header .wrap{padding-top:4px}}
+@media(max-width:520px){header .wrap{padding-top:4px}header nav .btn.ghost{min-height:36px;padding:0 14px;font-size:13px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--volt);color:var(--obsidian);font:800 16px/1 inherit;font-family:inherit;padding:16px 28px;border-radius:999px;text-decoration:none;min-height:50px;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .2s;will-change:transform}
 @media(hover:hover) and (pointer:fine){.btn:hover{box-shadow:0 10px 40px rgba(213,255,95,.35)}}
 .btn.sm{padding:12px 18px;min-height:44px;font-size:14px}
