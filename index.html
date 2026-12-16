@@ -39,15 +39,18 @@ h2{font-size:clamp(28px,4.2vw,52px);font-weight:800;line-height:1.02;letter-spac
 .skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--volt);color:var(--obsidian);font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none}
 .skip:focus{top:12px}
 #bar{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--volt);transform-origin:0 50%;transform:scaleX(0);z-index:50}
-header{position:sticky;top:0;z-index:40;margin-bottom:-64px;background:linear-gradient(180deg,rgba(1,1,1,.78),rgba(1,1,1,0));transition:background .35s,box-shadow .35s}
+header{position:sticky;top:0;z-index:40;margin-bottom:-72px;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(180deg,rgba(1,1,1,.88),rgba(1,1,1,0));transition:background .35s,box-shadow .35s}
 header.solid{background:rgba(1,1,1,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
-header .wrap{display:flex;align-items:center;gap:14px;height:64px}
-header .logo{height:34px;filter:invert(1)}
+header .wrap{display:flex;align-items:center;gap:14px;height:72px}
+header .logo{height:42px;filter:invert(1)}
 header .wrap>a:first-child{display:inline-flex;align-items:center;min-height:44px}
 nav{margin-left:auto;display:flex;align-items:center;gap:6px}
 nav a.l{display:none;align-items:center;min-height:44px;text-decoration:none;color:var(--mist);font-weight:700;font-size:14px;padding:0 12px;border-radius:999px}
 nav a.l:hover{color:var(--paper);background:rgba(255,255,255,.08)}
 @media(min-width:820px){nav a.l{display:inline-flex}}
+header nav .btn.ghost{min-height:38px;padding:0 16px;font-size:13.5px;background:rgba(1,1,1,.35);color:var(--volt);border:1.5px solid var(--volt);font-weight:800;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+header nav .btn.ghost:hover{background:var(--volt);color:var(--obsidian);box-shadow:0 6px 24px rgba(213,255,95,.3)}
+@media(max-width:520px){header .wrap{padding-top:4px}header nav .btn.ghost{min-height:36px;padding:0 14px;font-size:13px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--volt);color:var(--obsidian);font:800 16px/1 inherit;font-family:inherit;padding:16px 28px;border-radius:999px;text-decoration:none;min-height:50px;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .2s;will-change:transform}
 @media(hover:hover) and (pointer:fine){.btn:hover{box-shadow:0 10px 40px rgba(213,255,95,.35)}}
 .btn.sm{padding:12px 18px;min-height:44px;font-size:14px}
@@ -71,6 +74,25 @@ h1 .v{color:var(--volt)}
 .hero p.lead{margin-bottom:30px;animation:fade 1s .5s var(--ease) both}
 .cta{display:flex;gap:12px;flex-wrap:wrap;animation:fade 1s .65s var(--ease) both}
 @keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+/* headline gradient + soft shadow */
+.hero h1 .ln>span:not(.v){background:linear-gradient(180deg,#fff 10%,#c9dbe6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.hero h1 .v{-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;background-image:linear-gradient(180deg,#f4ffc2 0%,#D5FF5F 45%,#9fcf22 100%)}
+.hero h1 .ln>span:not(.v){filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
+.hero h1 .v{filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
+.hero h1 .ln{padding:.04em .12em .26em 0;margin-bottom:-.16em}
+.hero h1 .ln>span{padding:0 .06em .2em 0;margin-bottom:-.2em}
+@media(forced-colors:active){.hero h1 .ln>span:not(.v),.hero h1 .v{background:none;-webkit-text-fill-color:currentColor;filter:none}}
+/* mobile hero polish */
+@media(max-width:819px){
+ .hero .wrap{padding-top:120px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+ h1{font-size:clamp(52px,16vw,76px);line-height:.9;margin:12px 0 20px}
+ .hero p.lead{font-size:18px;line-height:1.5;max-width:34ch;margin-bottom:22px;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+ .hero .status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 12px;font-size:13px;margin-bottom:18px;background:rgba(1,1,1,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+ .hero .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 0 4px rgba(213,255,95,.18)}
+ .hero .cta{flex-direction:column;gap:10px}
+ .hero .cta .btn{width:100%}
+ .hero .cta .btn.ghost{display:none}
+}
 .scrollcue{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:28px;width:2px;height:64px;background:linear-gradient(var(--volt),transparent);animation:cue 1.8s ease-in-out infinite;display:none}
 @media(min-width:820px){.scrollcue{display:block}}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:0 0}50%{transform:scaleY(1);transform-origin:0 0}51%{transform-origin:0 100%}100%{transform:scaleY(0);transform-origin:0 100%}}
@@ -187,6 +209,22 @@ footer img{height:64px;margin:0 auto 14px}
 .flinks{display:flex;gap:6px 18px;justify-content:center;flex-wrap:wrap;margin:10px 0}
 .flinks a{padding:8px 4px;text-underline-offset:3px}
 input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,1em)}
+/* mobile section polish */
+@media(max-width:819px){
+ .statement{padding:56px 0 40px}
+ .statement p{font-size:clamp(32px,9.4vw,44px);line-height:1.06;max-width:none}
+ .skills h2,.gal h2{font-size:clamp(34px,10vw,44px);letter-spacing:-.04em;line-height:1}
+ .panel{gap:16px;padding:22px 0}
+ .pic{aspect-ratio:4/3;border-radius:24px}
+ .panel h3{font-size:30px;margin:2px 0 8px}
+ .panel p{font-size:16px;line-height:1.5}
+ .tags{margin-top:14px}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+ .step{padding:20px 16px 22px;border-radius:22px}
+ .step h3{font-size:18px;line-height:1.15}
+ .step p{font-size:14px;line-height:1.45}
+ .portal .cta .btn,.book .cta .btn{background:transparent;color:var(--volt);border:1.5px solid var(--volt);min-height:44px;padding:0 22px;font-size:15px;box-shadow:none}
+}
 </style>
 </head>
 <body>
@@ -207,7 +245,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <div class="eyebrow">Gina Fuchs Elite Fastpitch</div>
     <h1 aria-label="Train like it's game day.">
       <span class="ln"><span>Train like</span></span>
-      <span class="ln"><span>it&rsquo;s <span class="v">game</span></span></span>
+      <span class="ln"><span>it&rsquo;s</span> <span class="v">game</span></span>
       <span class="ln"><span class="v">day.</span></span>
     </h1>
     <p class="lead">Private fastpitch softball training in Pittsburgh for players ages 10 to 22. Real reps, honest coaching, and a plan built around you.</p>
