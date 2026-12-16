@@ -74,11 +74,11 @@ h1 .v{color:var(--volt)}
 .hero p.lead{margin-bottom:30px;animation:fade 1s .5s var(--ease) both}
 .cta{display:flex;gap:12px;flex-wrap:wrap;animation:fade 1s .65s var(--ease) both}
 @keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-/* headline depth + gradient */
+/* headline gradient + soft shadow */
 .hero h1 .ln>span:not(.v){background:linear-gradient(180deg,#fff 10%,#c9dbe6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .hero h1 .v{-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;background-image:linear-gradient(180deg,#f4ffc2 0%,#D5FF5F 45%,#9fcf22 100%)}
-.hero h1 .ln>span:not(.v){filter:drop-shadow(0 3px 0 rgba(0,0,0,.45)) drop-shadow(0 6px 8px rgba(0,0,0,.4))}
-.hero h1 .v{filter:drop-shadow(0 3px 0 #5f7d0e)}
+.hero h1 .ln>span:not(.v){filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
+.hero h1 .v{filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
 .hero h1 .ln{padding:.04em .12em .26em 0;margin-bottom:-.16em}
 .hero h1 .ln>span{padding:0 .06em .2em 0;margin-bottom:-.2em}
 @media(forced-colors:active){.hero h1 .ln>span:not(.v),.hero h1 .v{background:none;-webkit-text-fill-color:currentColor;filter:none}}
