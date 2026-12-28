@@ -10,6 +10,11 @@
 <meta property="og:description" content="Private fastpitch softball training in Pittsburgh for players ages 10 to 22.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.gfuchselite.com/">
+<meta property="og:image" content="https://www.gfuchselite.com/assets/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gina Fuchs Elite Fastpitch. Train like it's game day.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.gfuchselite.com/">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -225,6 +230,19 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
  .step p{font-size:14px;line-height:1.45}
  .portal .cta .btn,.book .cta .btn{background:transparent;color:var(--volt);border:1.5px solid var(--volt);min-height:44px;padding:0 22px;font-size:15px;box-shadow:none}
 }
+/* phone: shorter page */
+@media(max-width:819px){
+ .marquee,.closed .pic{display:none}
+ .statement{padding:40px 0 24px}
+ .statement p{font-size:clamp(26px,7.4vw,34px)}
+ .pic{aspect-ratio:16/10}
+ .panel{gap:12px;padding:16px 0}
+ .panel .tags{display:none}
+ .who,.meet,.portal,.book{padding:48px 0}
+ .gal,.where{padding:40px 0}
+ .galgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -16px 0;padding:0 16px 8px;scroll-padding-inline:16px}
+ .galgrid figure{flex:0 0 58vw;scroll-snap-align:start}
+}
 .bio{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
 .bio p{color:var(--mist);font-size:16px;line-height:1.6;max-width:56ch}
 .bio p+p{margin-top:12px}
@@ -323,16 +341,16 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <p class="lead">Every athlete gets a private portal. Everything from training lives in one place, so the work keeps going after you leave the field.</p>
   </div>
   <div class="phones rv">
-    <figure><div class="phone"><img src="assets/portal/hub.jpg" alt="Athlete portal Hub showing a greeting, the next session and upcoming sessions with reschedule and cancel buttons" width="640" height="1391" loading="lazy"></div><figcaption>Your Hub</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/recap.jpg" alt="A session recap showing homework, coach's notes and the warm up routine" width="640" height="1391" loading="lazy"></div><figcaption>Session recaps</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/messages.jpg" alt="A message conversation between an athlete and Coach Gina" width="640" height="1391" loading="lazy"></div><figcaption>Message Gina</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/home.jpg" alt="Athlete Portal Home screen showing the next lesson and upcoming sessions with Pay and Modify buttons" width="640" height="1391" loading="lazy"></div><figcaption>Home</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/recap.jpg" alt="A session recap showing homework with video upload and coach&rsquo;s notes" width="640" height="1391" loading="lazy"></div><figcaption>Session recaps</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/billing.jpg" alt="Billing screen showing upcoming lessons with a Pay online button and receipt history" width="640" height="1391" loading="lazy"></div><figcaption>Billing</figcaption></figure>
   </div>
   <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
   <div class="steps">
-    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, plus video clips to review.</p></div>
+    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, video clips, and HitTrax hitting results when Gina adds them.</p></div>
     <div class="step rv d1"><span class="glow"></span><h3>Your schedule</h3><p>See upcoming and past sessions. Book, cancel or reschedule right from your phone.</p></div>
     <div class="step rv d2"><span class="glow"></span><h3>Message Gina</h3><p>Ask a question or send an update. The whole conversation stays in one thread.</p></div>
-    <div class="step rv d3"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due and pull up receipts whenever you need them.</p></div>
+    <div class="step rv d3"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due, pay online by card and pull up receipts.</p></div>
   </div>
   <div class="cta rv" style="margin-top:32px;animation:none"><a class="btn mag" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></div>
   <p class="fine rv" style="margin-top:14px">For current athletes and their parents. Enter the email Gina has on file and you'll get a private sign-in link. No password.</p>
@@ -348,8 +366,8 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
 <section class="book closed" id="book"><div class="wrap bookgrid">
   <div class="pic rv"><img src="assets/images/gina-band.jpg" alt="Gina mid-swing on the tee in the batting cage" loading="lazy"></div>
   <div class="rv d1">
-    <h2>Not taking new athletes right now.</h2>
-    <p class="lead">Gina is not accepting new athletes at this time. Current athletes can sign in below. Questions? Email Gina.</p>
+    <h2>Questions? Email Gina.</h2>
+    <p class="lead">Current athletes can sign in to the portal below.</p>
     <div class="cta"><a class="btn mag" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></div>
     <div class="direct">
       <a href="mailto:gina@gfuchselite.com?subject=Question"><small>Email</small><strong>gina@gfuchselite.com</strong></a>
