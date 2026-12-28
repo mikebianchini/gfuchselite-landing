@@ -247,10 +247,16 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
  .galgrid figure{flex:0 0 58vw;scroll-snap-align:start}
 }
 .bio{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
-.bio{padding-left:0}
-.bio li{list-style:none;color:var(--mist);font-size:16px;line-height:1.5;max-width:52ch}
-.bio li+li{margin-top:14px}
-.bio b{display:block;color:var(--volt);font-weight:800;font-size:14px}
+.bio p{color:var(--mist);font-size:16px;line-height:1.6;max-width:56ch}
+.bio p+p{margin-top:12px}
+.path{display:grid;gap:14px;margin-top:40px}
+@media(min-width:860px){.path{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}}
+.school{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 22px}
+.school .sh h3{font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.school .sh p{color:var(--volt);font-weight:800;font-size:14px;margin-top:4px}
+.school ul{padding-left:18px;margin-top:14px;color:var(--mist);font-size:15px;line-height:1.5}
+.school li+li{margin-top:8px}
+.school li::marker{color:var(--volt)}
 </style>
 </head>
 <body>
@@ -296,13 +302,33 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <div class="eyebrow">Meet your coach</div>
     <h2>Coaching that talks to you, not at you.</h2>
     <p class="lead">Gina explains the why behind every drill, so it sticks.</p>
-    <ul class="bio">
-      <li><b>Penn State</b>Four-year starting outfielder, two-time captain, First Team All-Big Ten. Left as the career leader in stolen bases, hits and runs.</li>
-      <li><b>University of Pittsburgh</b>Division I assistant coach for 14 years.</li>
-      <li><b>Baldwin High School</b>Head softball coach, 2019&ndash;2022.</li>
-    </ul>
+    <div class="bio">
+      <p>Gina Fuchs brings more than 20 years of coaching, camps, clinics and private instruction to every session. She played in the Big Ten, coached Division I softball at Pitt and led a high school program before starting Gina Fuchs Elite Fastpitch.</p>
+      <p>Today she works with players on hitting, slapping and fielding, runs clinics and helps families through college recruiting.</p>
+    </div>
   </div>
-</div></section>
+</div><div class="wrap path">
+  <article class="school rv"><div class="sh"><h3>Penn State</h3><p>Player &middot; Outfield</p></div><ul>
+    <li>Four-year starter and two-time team captain</li>
+    <li>First Team All-Big Ten, three-time All-Region</li>
+    <li>Three-time Academic All-Big Ten</li>
+    <li>Left as the career leader in stolen bases (123), hits (238) and runs (149)</li>
+    <li>Set the single-season record with 42 stolen bases</li>
+  </ul></article>
+  <article class="school rv d1"><div class="sh"><h3>University of Pittsburgh</h3><p>Assistant coach &middot; 14 years</p></div><ul>
+    <li>Coached outfield, hitting, slapping and base running</li>
+    <li>Assisted with recruiting and scouting</li>
+    <li>Pitt&rsquo;s first NCAA Tournament bid and a Regional Final in 2015</li>
+    <li>2015 NFCA Mid-Atlantic Region Coaching Staff of the Year</li>
+    <li>Back-to-back 30-win seasons, 2015 and 2016</li>
+  </ul></article>
+  <article class="school rv d2"><div class="sh"><h3>Baldwin High School</h3><p>Head coach &middot; 2019&ndash;2022</p></div><ul>
+    <li>Joined as an assistant in 2018 and became head coach in 2019</li>
+    <li>Section 1-6A co-champions in her first season as head coach</li>
+    <li>Led the Highlanders for four spring seasons</li>
+  </ul></article>
+</div>
+</section>
 
 <section class="skills" id="train"><div class="wrap">
   <div class="rv"><h2>Every part of your game.</h2></div>
