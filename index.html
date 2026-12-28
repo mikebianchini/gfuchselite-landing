@@ -150,11 +150,6 @@ h1 .v{color:var(--volt)}
 .hero-bg{background-position:24% 30%}@media(min-width:900px){.hero-bg{background-position:50% 28%}}
 .hero .wrap>*{max-width:100%}@media(min-width:900px){.hero .wrap>*{margin-left:40%;max-width:60%}.hero .wrap{padding-left:24px}}
 .status{display:inline-block;margin-bottom:22px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--paper);font-weight:700;font-size:14px}
-.gal{padding:clamp(48px,8vw,96px) 0}
-.galgrid{display:grid;gap:12px;margin-top:32px;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(min-width:860px){.galgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.galgrid figure:nth-child(even){margin-top:36px}}
-.galgrid figure{border-radius:22px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);margin:0}
-.galgrid img{width:100%;height:100%;object-fit:cover;display:block}
 .camps{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
 .campgrid,.psu{display:grid;gap:12px;margin-top:28px}
 .campgrid figure,.psu figure{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
@@ -228,7 +223,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
 @media(max-width:819px){
  .statement{padding:56px 0 40px}
  .statement p{font-size:clamp(32px,9.4vw,44px);line-height:1.06;max-width:none}
- .skills h2,.gal h2{font-size:clamp(34px,10vw,44px);letter-spacing:-.04em;line-height:1}
+ .skills h2{font-size:clamp(34px,10vw,44px);letter-spacing:-.04em;line-height:1}
  .panel{gap:16px;padding:22px 0}
  .pic{aspect-ratio:4/3;border-radius:24px}
  .panel h3{font-size:30px;margin:2px 0 8px}
@@ -249,9 +244,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
  .panel{gap:12px;padding:16px 0}
  .panel .tags{display:none}
  .who,.meet,.portal,.book{padding:48px 0}
- .gal,.where{padding:40px 0}
- .galgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -16px 0;padding:0 16px 8px;scroll-padding-inline:16px}
- .galgrid figure{flex:0 0 58vw;scroll-snap-align:start}
+ .where{padding:40px 0}
 }
 .bio{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
 .bio p{color:var(--mist);font-size:16px;line-height:1.6;max-width:56ch}
@@ -349,7 +342,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <div class="rv d1"><h3>Hitting</h3><p>Mechanics, timing and bat speed so you walk to the plate ready to drive the ball.</p><ul class="tags"><li>Swing path</li><li>Timing</li><li>Bat speed</li></ul></div>
   </article>
   <article class="panel">
-    <div class="pic whole rv"><img src="assets/images/gina-slap.jpg" alt="Gina demonstrating a slap swing while a player watches" width="1600" height="900" loading="lazy"></div>
+    <div class="pic whole rv"><img src="assets/images/gina-slap.jpg" alt="Gina demonstrating a swing while a player watches" width="1600" height="900" loading="lazy"></div>
     <div class="rv d1"><h3>Slapping</h3><p>Footwork and bat control that turn your speed into a real weapon.</p><ul class="tags"><li>Footwork</li><li>Bat control</li><li>Speed</li></ul></div>
   </article>
   <article class="panel">
@@ -363,16 +356,6 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   <h2 class="rv">Built for every level.</h2>
   <p class="lead rv d1" style="margin-inline:auto">Rec and travel players, high school varsity, college athletes and college-bound recruits. New to a skill or fine-tuning the details, every level trains here.</p>
   <ul class="levels rv d2"><li>Youth</li><li>High school</li><li>College &amp; recruits</li></ul>
-</div></section>
-
-<section class="gal"><div class="wrap">
-  <div class="rv"><h2>Inside a session.</h2></div>
-  <div class="galgrid">
-    <figure class="rv"><img src="assets/images/gina-s1.jpg" alt="Gina correcting a player's grip on the bat" loading="lazy"></figure>
-    <figure class="rv d1"><img src="assets/images/gina-s2.jpg" alt="Gina talking a player through her swing" loading="lazy"></figure>
-    <figure class="rv d2"><img src="assets/images/gina-s3.jpg" alt="Gina talking to a group of players" loading="lazy"></figure>
-    <figure class="rv d3"><img src="assets/images/gina-s4.jpg" alt="Gina loaded and ready to swing" loading="lazy"></figure>
-  </div>
 </div></section>
 
 <section class="camps" id="camps"><div class="wrap">
