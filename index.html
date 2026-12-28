@@ -155,6 +155,14 @@ h1 .v{color:var(--volt)}
 @media(min-width:860px){.galgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.galgrid figure:nth-child(even){margin-top:36px}}
 .galgrid figure{border-radius:22px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);margin:0}
 .galgrid img{width:100%;height:100%;object-fit:cover;display:block}
+.camps{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
+.campgrid,.psu{display:grid;gap:12px;margin-top:28px}
+.campgrid figure,.psu figure{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.campgrid img,.psu img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.psu{grid-template-columns:minmax(0,9fr) minmax(0,16fr);max-width:760px;margin-inline:auto;width:100%}
+.psu img{aspect-ratio:auto;height:clamp(200px,32vw,340px)}
+.psucap{grid-column:1/-1;max-width:none;justify-self:center;text-align:center;color:var(--mist);font-size:14px;margin:0}
+@media(min-width:860px){.campgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
 .meet{padding:clamp(72px,11vw,140px) 0}
 .meetgrid{display:grid;gap:32px;grid-template-columns:1fr;align-items:center}
 @media(min-width:860px){.meetgrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px}}
@@ -306,7 +314,11 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
       <p>Today she is one of the most respected coaches in the Pittsburgh area. For 10 years, players have come to her to sharpen their swing, their speed and their glove, and to get honest guidance on the road to college softball.</p>
     </div>
   </div>
-</div><div class="wrap path">
+</div><div class="wrap"><div class="psu rv">
+  <figure><img src="assets/images/psu-bat.jpg" alt="Gina at bat for Penn State" width="900" height="1200" loading="lazy"></figure>
+  <figure><img src="assets/images/psu-slide.jpg" alt="Gina sliding into a base for Penn State" width="1200" height="900" loading="lazy"></figure>
+  <p class="psucap">Gina as a player at Penn State</p>
+</div></div><div class="wrap path">
   <article class="school rv"><div class="sh"><h3>Penn State</h3><p>Player &middot; Outfield</p></div><ul>
     <li>Four-year starter and two-time team captain</li>
     <li>First Team All-Big Ten, three-time All-Region</li>
@@ -357,9 +369,18 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   <div class="rv"><h2>Inside a session.</h2></div>
   <div class="galgrid">
     <figure class="rv"><img src="assets/images/gina-s1.jpg" alt="Gina correcting a player's grip on the bat" loading="lazy"></figure>
-    <figure class="rv d1"><img src="assets/images/gina-s2.jpg" alt="Gina showing her grip on the bat" loading="lazy"></figure>
+    <figure class="rv d1"><img src="assets/images/gina-s2.jpg" alt="Gina talking a player through her swing" loading="lazy"></figure>
     <figure class="rv d2"><img src="assets/images/gina-s3.jpg" alt="Gina talking to a group of players" loading="lazy"></figure>
     <figure class="rv d3"><img src="assets/images/gina-s4.jpg" alt="Gina loaded and ready to swing" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="camps" id="camps"><div class="wrap">
+  <div class="rv"><h2>Camps and clinics.</h2><p class="lead">Group training outdoors and in the cage, with the same hands-on coaching.</p></div>
+  <div class="campgrid">
+    <figure class="rv"><img src="assets/images/camp-talk.jpg" alt="Gina speaking to young players at an outdoor camp" width="1200" height="900" loading="lazy"></figure>
+    <figure class="rv d1"><img src="assets/images/camp-drill.jpg" alt="Gina running a hitting drill on a softball field" width="1200" height="900" loading="lazy"></figure>
+    <figure class="rv d2"><img src="assets/images/camp-clinic.jpg" alt="Gina leading a clinic for a group of players indoors" width="1200" height="900" loading="lazy"></figure>
   </div>
 </div></section>
 
@@ -392,7 +413,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
 </div></section>
 
 <section class="book closed" id="book"><div class="wrap bookgrid">
-  <div class="pic rv"><img src="assets/images/gina-band.jpg" alt="Gina mid-swing on the tee in the batting cage" loading="lazy"></div>
+  <div class="pic rv"><img src="assets/images/gina-band.jpg" alt="Gina swinging off the tee in the batting cage" loading="lazy"></div>
   <div class="rv d1">
     <h2>Want to train with Gina?</h2>
     <p class="lead">Gina isn't accepting new athletes right now. Email her your player's age and what they want to work on to ask about future openings.</p>
