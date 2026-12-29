@@ -171,6 +171,18 @@ h1 .v{color:var(--volt)}
 .price-note{margin-top:14px}
 @media(min-width:760px){.prices{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 
+/* icons */
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ic.tile{display:block;width:46px;height:46px;padding:11px;border-radius:14px;color:var(--volt);background:rgba(213,255,95,.1);border:1px solid rgba(213,255,95,.28);margin-bottom:14px}
+.ic.st{display:block;width:22px;height:22px;color:var(--volt);margin-bottom:8px}
+.eyebrow{display:flex;align-items:center;gap:8px}
+.hero .eyebrow{display:block}
+.direct small .ic,.btn .ic{display:inline-block;vertical-align:-4px;margin-right:7px}
+.direct small .ic{width:16px;height:16px}
+.prices li{grid-template-columns:auto minmax(0,1fr) auto}
+.prices li .ic.tile{grid-column:1;grid-row:1/3;margin:0}
+.prices li h3,.prices li p{grid-column:2}.prices li b{grid-column:3}
+
 /* camps & meet */
 .camps{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
 .campgrid,.psu{display:grid;gap:12px;margin-top:28px}
@@ -275,6 +287,7 @@ footer img{height:64px;margin:0 auto 14px}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div id="bar"></div>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5M22 9v5"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M15.5 4.8a3.5 3.5 0 010 6.4M17.5 14.8c2.2.7 3.6 2.4 4 5.2"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-4.2 3.9-6.5 8-6.5s7.3 2.3 8 6.5"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.6-3.2 7.6-8 9-4.8-1.4-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18h3"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 011-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4v1a3 3 0 003 3M17 6h3v1a3 3 0 01-3 3M12 14v4M8 21h8M9.5 18h5"/></symbol><symbol id="i-board" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.5h6V4M9 10h6M9 14h6"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="M15.5 10.5l6-3v9l-6-3"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol><symbol id="i-nav" viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 3 3 7.5z"/></symbol></svg>
 <header><div class="wrap">
   <a href="#main" aria-label="Gina Fuchs Elite Fastpitch, home"><img class="logo" src="assets/logos/fuchs-elite-full-logo.svg" alt="Gina Fuchs Elite"></a>
   <nav>
@@ -293,7 +306,7 @@ footer img{height:64px;margin:0 auto 14px}
       <span class="ln"><span>be</span> <span class="v">elite.</span></span>
     </h1>
     <p class="lead"><strong>High-level, expert training for athletes who want to compete at the top.</strong></p>
-    <ul class="stats hero-stats"><li><b>90+</b><span>players helped to play in college</span></li><li><b>300+</b><span>athletes trained</span></li><li><b>10</b><span>years of training athletes</span></li></ul>
+    <ul class="stats hero-stats"><li><svg class="ic st" aria-hidden="true"><use href="#i-cap"/></svg><b>90+</b><span>players helped to play in college</span></li><li><svg class="ic st" aria-hidden="true"><use href="#i-users"/></svg><b>300+</b><span>athletes trained</span></li><li><svg class="ic st" aria-hidden="true"><use href="#i-cal"/></svg><b>10</b><span>years of training athletes</span></li></ul>
     <div class="cta"><a class="btn mag" href="https://data.gfuchselite.com/join">Inquire about training</a><a class="btn ghost mag" href="#train">See what you'll work on</a></div>
   </div>
   <div class="scrollcue" aria-hidden="true"></div>
@@ -308,7 +321,7 @@ footer img{height:64px;margin:0 auto 14px}
 <section class="meet"><div class="wrap meetgrid">
   <div class="pic rv"><img src="assets/images/gina-portrait.jpg" alt="Portrait of Gina Fuchs smiling in the training facility" loading="lazy"></div>
   <div class="rv d1">
-    <div class="eyebrow">Meet your coach</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Meet your coach</div>
     <h2>Expert coaching from the Division I level.</h2>
     <p class="lead">Gina teaches the why behind every rep, so it sticks when it counts.</p>
     <div class="bio">
@@ -321,21 +334,21 @@ footer img{height:64px;margin:0 auto 14px}
   <figure><img src="assets/images/psu-slide.jpg" alt="Gina sliding into a base for Penn State" width="1200" height="900" loading="lazy"></figure>
   <p class="psucap">Gina as a player at Penn State</p>
 </div></div><div class="wrap path">
-  <article class="school rv"><div class="sh"><h3>Penn State</h3><p>Player &middot; Outfield</p></div><ul>
+  <article class="school rv"><div class="sh"><svg class="ic tile" aria-hidden="true"><use href="#i-trophy"/></svg><h3>Penn State</h3><p>Player &middot; Outfield</p></div><ul>
     <li>Four-year starter and two-time team captain</li>
     <li>First Team All-Big Ten, three-time All-Region</li>
     <li>Three-time Academic All-Big Ten</li>
     <li>Left as the career leader in stolen bases (123), hits (238) and runs (149)</li>
     <li>Set the single-season record with 42 stolen bases</li>
   </ul></article>
-  <article class="school rv d1"><div class="sh"><h3>University of Pittsburgh</h3><p>Assistant coach &middot; 14 years</p></div><ul>
+  <article class="school rv d1"><div class="sh"><svg class="ic tile" aria-hidden="true"><use href="#i-board"/></svg><h3>University of Pittsburgh</h3><p>Assistant coach &middot; 14 years</p></div><ul>
     <li>Coached outfield, hitting, slapping and base running</li>
     <li>Assisted with recruiting and scouting</li>
     <li>Pitt&rsquo;s first NCAA Tournament bid and a Regional Final in 2015</li>
     <li>2015 NFCA Mid-Atlantic Region Coaching Staff of the Year</li>
     <li>Back-to-back 30-win seasons, 2015 and 2016</li>
   </ul></article>
-  <article class="school rv d2"><div class="sh"><h3>Baldwin High School</h3><p>Head coach &middot; 2019&ndash;2022</p></div><ul>
+  <article class="school rv d2"><div class="sh"><svg class="ic tile" aria-hidden="true"><use href="#i-flag"/></svg><h3>Baldwin High School</h3><p>Head coach &middot; 2019&ndash;2022</p></div><ul>
     <li>Joined as an assistant in 2018 and became head coach in 2019</li>
     <li>Section 1-6A co-champions in her first season as head coach</li>
     <li>Led the Highlanders for four spring seasons</li>
@@ -345,7 +358,7 @@ footer img{height:64px;margin:0 auto 14px}
 
 <section class="skills" id="train"><div class="wrap">
   <div class="rv">
-    <div class="eyebrow">Instruction</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Instruction</div>
     <h2>Individual and small group instruction for every part of your game.</h2>
     <p class="lead">This instruction holds a high standard. It is for serious athletes, from age 11 through college, who will put in the work to be their best.</p>
     <ul class="levels"><li>Middle school</li><li>High school</li><li>College</li></ul>
@@ -353,18 +366,18 @@ footer img{height:64px;margin:0 auto 14px}
 
   <article class="panel">
     <div class="pic whole rv"><img src="assets/images/gina-hit.jpg" alt="Gina guiding a player&rsquo;s hands through a swing at the tee" width="1600" height="900" loading="lazy"></div>
-    <div class="rv d1"><h3>Hitting</h3><p class="kind">Individual and small group</p><p>Become a complete hitter: mechanics, timing, routine, plan and mental game. The mental side is often overlooked, yet it matters most and sets the great hitters apart from the good ones. Gina teaches it with proven techniques.</p><p>No two hitters are the same, so training is tailored to your abilities and tracked with technology and metrics.</p><ul class="tags"><li>Mechanics</li><li>Timing</li><li>Routine &amp; plan</li><li>Mental game</li></ul></div>
+    <div class="rv d1"><svg class="ic tile" aria-hidden="true"><use href="#i-target"/></svg><h3>Hitting</h3><p class="kind">Individual and small group</p><p>Become a complete hitter: mechanics, timing, routine, plan and mental game. The mental side is often overlooked, yet it matters most and sets the great hitters apart from the good ones. Gina teaches it with proven techniques.</p><p>No two hitters are the same, so training is tailored to your abilities and tracked with technology and metrics.</p><ul class="tags"><li>Mechanics</li><li>Timing</li><li>Routine &amp; plan</li><li>Mental game</li></ul></div>
   </article>
   <article class="panel">
     <div class="pic whole rv"><img src="assets/images/gina-slap.jpg" alt="Gina demonstrating a slap swing while a player watches" width="1600" height="900" loading="lazy"></div>
-    <div class="rv d1"><h3>Slapping</h3><p class="kind">Individual and small group</p><p>Gina is a widely known expert in slapping, with credentials no one else in the area has. The focus is barrel control and footwork, plus advanced techniques and slaps that create chaos at the highest level.</p><ul class="tags"><li>Barrel control</li><li>Footwork</li><li>Advanced slaps</li></ul></div>
+    <div class="rv d1"><svg class="ic tile" aria-hidden="true"><use href="#i-bolt"/></svg><h3>Slapping</h3><p class="kind">Individual and small group</p><p>Gina is a widely known expert in slapping, with credentials no one else in the area has. The focus is barrel control and footwork, plus advanced techniques and slaps that create chaos at the highest level.</p><ul class="tags"><li>Barrel control</li><li>Footwork</li><li>Advanced slaps</li></ul></div>
   </article>
   <article class="panel">
     <div class="pic whole rv"><img src="assets/images/gina-field.jpg" alt="Gina showing a player where to set her glove for a ground ball" width="1600" height="900" loading="lazy"></div>
-    <div class="rv d1"><h3>Fielding</h3><p class="kind">Individual and small group</p><p>Specializing in outfield technique: fielding, footwork, throwing and more.</p><ul class="tags"><li>Outfield</li><li>Footwork</li><li>Throwing</li></ul></div>
+    <div class="rv d1"><svg class="ic tile" aria-hidden="true"><use href="#i-shield"/></svg><h3>Fielding</h3><p class="kind">Individual and small group</p><p>Specializing in outfield technique: fielding, footwork, throwing and more.</p><ul class="tags"><li>Outfield</li><li>Footwork</li><li>Throwing</li></ul></div>
   </article>
   <div class="recruit rv">
-    <h3>Recruiting consulting</h3>
+    <svg class="ic tile" aria-hidden="true"><use href="#i-cap"/></svg><h3>Recruiting consulting</h3>
     <p>As your recruiting advocate, Gina uses her experience as a recruiter and coach to guide you through the complex process of getting recruited. She has helped numerous players earn athletic scholarships and live out their dream of playing at the next level.</p>
     <a class="btn" href="mailto:gina@gfuchselite.com?subject=Recruiting%20services&amp;body=Hi%20Gina%2C%0A%0AAthlete%20name%3A%20%0AGrad%20year%3A%20%0APosition(s)%3A%20%0AQuestions%3A%20">Request recruiting info</a>
   </div>
@@ -372,7 +385,7 @@ footer img{height:64px;margin:0 auto 14px}
 
 <section class="portal" id="portal"><div class="wrap">
   <div class="rv">
-    <div class="eyebrow">Athlete portal</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Athlete portal</div>
     <h2>Your training, all in one place.</h2>
     <p class="lead">A state-of-the-art app keeps everything in one place, exclusive to Gina Fuchs Elite individual lessons.</p>
   </div>
@@ -384,17 +397,17 @@ footer img{height:64px;margin:0 auto 14px}
   </div>
   <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
   <div class="steps">
-    <div class="step wide feat rv"><span class="glow"></span><h3>Video from your session</h3><p>Gina shares clips from your session straight to your portal, so you can watch your swing again and see exactly what to work on.</p></div>
-    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework.</p></div>
-    <div class="step rv d1"><span class="glow"></span><h3>Schedule &amp; billing</h3><p>Book, reschedule and pay from your phone.</p></div>
-    <div class="step last rv d2"><span class="glow"></span><h3>HitTrax stats</h3><p>When HitTrax is available, track your hitting numbers over time.</p></div>
+    <div class="step wide feat rv"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-video"/></svg><h3>Video from your session</h3><p>Gina shares clips from your session straight to your portal, so you can watch your swing again and see exactly what to work on.</p></div>
+    <div class="step rv"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-board"/></svg><h3>Session recaps</h3><p>Notes, drills and homework.</p></div>
+    <div class="step rv d1"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-cal"/></svg><h3>Schedule &amp; billing</h3><p>Book, reschedule and pay from your phone.</p></div>
+    <div class="step last rv d2"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-chart"/></svg><h3>HitTrax stats</h3><p>When HitTrax is available, track your hitting numbers over time.</p></div>
   </div>
   <p class="fine rv" style="margin-top:24px">Already training with Gina? <a href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></p>
 </div></section>
 
 <section class="camps" id="camps"><div class="wrap">
   <div class="rv">
-    <div class="eyebrow">Camps &amp; clinics</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Camps &amp; clinics</div>
     <h2>Camps and clinics.</h2>
     <p class="lead">Widely regarded, high-level training in a group setting. Camps and clinics run throughout the year, covering all skills, with specialized slapping, hitting and fielding camps.</p>
   </div>
@@ -408,21 +421,21 @@ footer img{height:64px;margin:0 auto 14px}
 
 <section class="pricing" id="pricing"><div class="wrap">
   <div class="rv">
-    <div class="eyebrow">Pricing</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg>Pricing</div>
     <h2>Lesson rates.</h2>
   </div>
-  <ul class="prices"><li class="rv"><h3>30 min individual lesson</h3><p>One on one with Gina</p><b>$70</b></li><li class="rv d1"><h3>1 hour individual lesson</h3><p>For approved athletes</p><b>$140</b></li><li class="rv d2"><h3>Small group hitting</h3><p>1 hour, per athlete</p><b>$60</b></li><li class="rv"><h3>Small group slapping</h3><p>1 hour, per athlete</p><b>$60</b></li></ul>
+  <ul class="prices"><li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-user"/></svg><h3>30 min individual lesson</h3><p>One on one with Gina</p><b>$70</b></li><li class="rv d1"><svg class="ic tile" aria-hidden="true"><use href="#i-clock"/></svg><h3>1 hour individual lesson</h3><p>For approved athletes</p><b>$140</b></li><li class="rv d2"><svg class="ic tile" aria-hidden="true"><use href="#i-users"/></svg><h3>Small group hitting</h3><p>1 hour, per athlete</p><b>$60</b></li><li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-users"/></svg><h3>Small group slapping</h3><p>1 hour, per athlete</p><b>$60</b></li></ul>
   <p class="fine price-note rv">2027 rates. Pay by cash or card. Card payments add a processing fee.</p>
 </div></section>
 
 <section class="where" id="locations"><div class="wrap rv">
-  <div class="eyebrow">Where we train</div>
+  <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Where we train</div>
   <h2>Training locations.</h2>
   <div class="loc">
     <div>
       <h3>D-BAT South Pittsburgh</h3>
       <address>3200 Industrial Blvd.<br>Bethel Park, PA 15102</address>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=D-BAT+Pittsburgh+South%2C+3200+Industrial+Blvd%2C+Bethel+Park%2C+PA+15102" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=D-BAT+Pittsburgh+South%2C+3200+Industrial+Blvd%2C+Bethel+Park%2C+PA+15102" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>Get directions</a>
       <p class="fine">Gina Fuchs Elite Fastpitch is independent and is not affiliated with D-BAT.</p>
     </div>
     <iframe class="map" title="Map of D-BAT South Pittsburgh" src="https://www.google.com/maps?q=3200+Industrial+Blvd,+Bethel+Park,+PA+15102&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -436,7 +449,7 @@ footer img{height:64px;margin:0 auto 14px}
     <p class="lead">Fill out a short form about your athlete and Gina will be in touch.</p>
     <div class="cta"><a class="btn mag" href="https://data.gfuchselite.com/join">Inquire about training</a><a class="btn ghost mag" href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></div>
     <div class="direct">
-      <a href="mailto:gina@gfuchselite.com?subject=Question"><small>Email</small><strong>gina@gfuchselite.com</strong></a>
+      <a href="mailto:gina@gfuchselite.com?subject=Question"><small><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email</small><strong>gina@gfuchselite.com</strong></a>
     </div>
   </div>
 </div></section>
