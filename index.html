@@ -61,6 +61,8 @@ header nav .btn.ghost:hover{background:var(--volt);color:var(--obsidian);box-sha
 .btn.sm{padding:12px 18px;min-height:44px;font-size:14px}
 .btn:active{transform:translateY(1px) scale(.98)}
 .btn{font-weight:800}
+@media(prefers-reduced-motion:no-preference){.btn[href$="/join"]{animation:pulse 2s ease-out infinite}.btn[href$="/join"]:hover{animation:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(213,255,95,.7)}70%,100%{box-shadow:0 0 0 18px rgba(213,255,95,0)}}
 .btn.ghost{background:transparent;color:var(--paper);border:1.5px solid var(--line)}
 .btn.ghost:hover{background:rgba(255,255,255,.08);box-shadow:none}
 
