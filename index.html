@@ -145,6 +145,7 @@ h1 .v{color:var(--volt)}
 .step p{color:var(--mist);font-size:15px}
 .glow{position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(213,255,95,.16),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
 .step:hover .glow{opacity:1}
+.step.wide{grid-column:1/-1}
 
 /* booking */
 .hero-bg{background-position:24% 30%}@media(min-width:900px){.hero-bg{background-position:50% 28%}}
@@ -388,7 +389,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   <div class="rv">
     <div class="eyebrow">Athlete portal</div>
     <h2>Your training, all in one place.</h2>
-    <p class="lead">Every athlete who trains with Gina gets a private portal. Notes, homework, schedule and billing live in one place, so the work keeps going at home.</p>
+    <p class="lead">Every athlete who trains with Gina gets a private portal. Notes, homework, schedule and billing are right there, so the work keeps going at home.</p>
   </div>
   <div class="phones rv">
     <figure><div class="phone"><img src="assets/portal/home.jpg" alt="Athlete Portal Home screen showing the next lesson and upcoming sessions with Pay and Modify buttons" width="640" height="1391" loading="lazy"></div><figcaption>Home</figcaption></figure>
@@ -397,10 +398,11 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   </div>
   <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
   <div class="steps">
-    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, video clips, and HitTrax hitting results when Gina adds them.</p></div>
+    <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session, plus video clips.</p></div>
     <div class="step rv d1"><span class="glow"></span><h3>Your schedule</h3><p>See upcoming and past sessions. Book, cancel or reschedule right from your phone.</p></div>
     <div class="step rv d2"><span class="glow"></span><h3>Message Gina</h3><p>Ask a question or send an update. The whole conversation stays in one thread.</p></div>
     <div class="step rv d3"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due, pay online by card and pull up receipts.</p></div>
+    <div class="step wide rv"><span class="glow"></span><h3>HitTrax stat tracking</h3><p>When HitTrax is available, see your hitting numbers from each session and track how they change over time.</p></div>
   </div>
   <p class="fine rv" style="margin-top:24px">Already training with Gina? <a href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></p>
 </div></section>
