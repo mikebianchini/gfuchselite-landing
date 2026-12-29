@@ -169,7 +169,7 @@ h1 .v{color:var(--volt)}
 .portal{padding:clamp(72px,11vw,140px) 0;border-top:1px solid var(--line)}
 .phones{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:36px -16px 8px;padding:8px 16px 18px;-webkit-overflow-scrolling:touch}
 .phones figure{flex:0 0 min(68vw,280px);margin:0;scroll-snap-align:center}
-@media(min-width:860px){.phones{overflow:visible;margin:48px 0 8px;padding:0;justify-content:center;gap:32px}.phones figure{flex:0 1 280px}.phones figure:nth-child(2){margin-top:-28px}}
+@media(min-width:860px){.phones{overflow:visible;margin:48px 0 8px;padding:0;justify-content:center;gap:32px}.phones figure{flex:0 1 260px;min-width:0}.phones figure:nth-child(even){margin-top:-28px}}
 .phone{border-radius:38px;padding:8px;background:linear-gradient(160deg,#2a3340,#0b0f14);border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.55)}
 .phone img{display:block;width:100%;height:auto;border-radius:30px;aspect-ratio:402/874;object-fit:cover;object-position:top}
 .phones figcaption{margin-top:14px;text-align:center;color:var(--mist);font-size:14px;font-weight:700}
@@ -394,7 +394,8 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
   </div>
   <div class="phones rv">
     <figure><div class="phone"><img src="assets/portal/home.jpg" alt="Athlete Portal Home screen showing the next lesson and upcoming sessions with Pay and Modify buttons" width="640" height="1391" loading="lazy"></div><figcaption>Home</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/recap.jpg" alt="A session recap showing homework with video upload and coach&rsquo;s notes" width="640" height="1391" loading="lazy"></div><figcaption>Session recaps</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/recap.jpg?v=2" alt="A session recap with two video clips from the lesson, ready to play" width="640" height="1391" loading="lazy"></div><figcaption>Session video</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/hittrax.jpg" alt="HitTrax report showing exit velocity, launch angle, longest hit and personal bests" width="640" height="1391" loading="lazy"></div><figcaption>HitTrax stats</figcaption></figure>
     <figure><div class="phone"><img src="assets/portal/billing.jpg" alt="Billing screen showing upcoming lessons with a Pay online button and receipt history" width="640" height="1391" loading="lazy"></div><figcaption>Billing</figcaption></figure>
   </div>
   <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
