@@ -216,6 +216,11 @@ h1 .v{color:var(--volt)}
 .phone img{display:block;width:100%;height:auto;border-radius:30px;aspect-ratio:402/874;object-fit:cover;object-position:top}
 .phones figcaption{margin-top:14px;text-align:center;color:var(--mist);font-size:14px;font-weight:700}
 .portal .lead{max-width:56ch}
+.portal .lead strong{color:var(--volt)}
+.phones.three figcaption{font-weight:500;font-size:15px;line-height:1.45;padding:0 6px}
+.phones.three figcaption strong{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--paper);font-size:19px;font-weight:800;margin-bottom:4px}
+.phones.three figcaption .ic{color:var(--volt)}
+@media(min-width:900px){.portal .phead{text-align:center}.portal .phead .eyebrow{justify-content:center}.portal .phead .lead{margin-inline:auto}.phones.three{justify-content:center;gap:56px;overflow:visible}.phones.three figure{flex:0 0 270px}}
 
 /* locations */
 .where{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
@@ -399,25 +404,18 @@ footer img{height:64px;margin:0 auto 14px}
 </div></section>
 
 <section class="portal" id="portal"><div class="wrap">
-  <div class="rv">
-    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Athlete portal</div>
-    <h2>Your training, all in one place.</h2>
-    <p class="lead">A state-of-the-art app keeps everything in one place, exclusive to Gina Fuchs Elite individual lessons.</p>
+  <div class="rv phead">
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Only with Gina</div>
+    <h2>Your lesson goes home with you.</h2>
+    <p class="lead">Every athlete gets a private portal with video and notes from their own lessons. <strong>Other trainers don't offer this.</strong></p>
   </div>
-  <div class="phones rv">
-    <figure><div class="phone"><img src="assets/portal/home.jpg" alt="Athlete Portal Home screen showing the next lesson and upcoming sessions with Pay and Modify buttons" width="640" height="1391" loading="lazy"></div><figcaption>Home</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/recap.jpg?v=2" alt="A session recap with two video clips from the lesson, ready to play" width="640" height="1391" loading="lazy"></div><figcaption>Session video</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/hittrax.jpg" alt="HitTrax report showing exit velocity, launch angle, longest hit and personal bests" width="640" height="1391" loading="lazy"></div><figcaption>HitTrax stats</figcaption></figure>
-    <figure><div class="phone"><img src="assets/portal/billing.jpg" alt="Billing screen showing upcoming lessons with a Pay online button and receipt history" width="640" height="1391" loading="lazy"></div><figcaption>Billing</figcaption></figure>
+  <div class="phones three rv">
+    <figure><div class="phone"><img src="assets/portal/recap.jpg?v=2" alt="A session recap with two video clips from the lesson, ready to play" width="640" height="1391" loading="lazy"></div><figcaption><strong><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg>Rewatch your swing</strong>Video and notes from your session, so you know what to work on.</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/hittrax.jpg" alt="HitTrax report showing exit velocity, launch angle, longest hit and personal bests" width="640" height="1391" loading="lazy"></div><figcaption><strong><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>See your progress</strong>Your HitTrax hitting numbers over time, when available.</figcaption></figure>
+    <figure><div class="phone"><img src="assets/portal/home.jpg" alt="Athlete Portal Home screen showing the next lesson and upcoming sessions with Pay and Modify buttons" width="640" height="1391" loading="lazy"></div><figcaption><strong><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Book and pay</strong>Schedule, reschedule and pay right from your phone.</figcaption></figure>
   </div>
-  <p class="fine" style="text-align:center">Screens show a sample athlete.</p>
-  <div class="steps">
-    <div class="step wide feat rv"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-video"/></svg><h3>Video from your session</h3><p>Gina shares clips from your session straight to your portal, so you can watch your swing again and see exactly what to work on.</p></div>
-    <div class="step rv"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-board"/></svg><h3>Session recaps</h3><p>Notes, drills and homework.</p></div>
-    <div class="step rv d1"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-cal"/></svg><h3>Schedule &amp; billing</h3><p>Book, reschedule and pay from your phone.</p></div>
-    <div class="step last rv d2"><span class="glow"></span><svg class="ic tile" aria-hidden="true"><use href="#i-chart"/></svg><h3>HitTrax stats</h3><p>When HitTrax is available, track your hitting numbers over time.</p></div>
-  </div>
-  <p class="fine rv" style="margin-top:24px">Already training with Gina? <a href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></p>
+  <p class="fine rv">Included with individual lessons. Screens show a sample athlete.</p>
+  <p class="fine rv">Already training with Gina? <a href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></p>
 </div></section>
 
 <section class="camps" id="camps"><div class="wrap">
