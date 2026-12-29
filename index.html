@@ -216,6 +216,14 @@ h1 .v{color:var(--volt)}
 .phone img{display:block;width:100%;height:auto;border-radius:30px;aspect-ratio:402/874;object-fit:cover;object-position:top}
 .phones figcaption{margin-top:14px;text-align:center;color:var(--mist);font-size:14px;font-weight:700}
 .portal .lead{max-width:56ch}
+.apart{padding:clamp(56px,8vw,100px) 0;border-top:1px solid var(--line)}
+.apart h2{margin-bottom:28px}
+.apart ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.apart li{display:flex;align-items:center;gap:18px;padding:20px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.apart li .tile{flex:none;margin:0}
+.apart h3{font-size:20px;letter-spacing:-.02em}
+.apart p{color:var(--mist);font-size:15px;margin-top:2px}
+@media(min-width:800px){.apart ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .portal .lead strong{color:var(--volt)}
 .phones.three figcaption{font-weight:500;font-size:15px;line-height:1.45;padding:0 6px}
 .phones.three figcaption strong{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--paper);font-size:19px;font-weight:800;margin-bottom:4px}
@@ -373,6 +381,16 @@ footer img{height:64px;margin:0 auto 14px}
 </div>
 </section>
 
+<section class="apart" id="why"><div class="wrap">
+  <h2 class="rv">What sets Gina apart.</h2>
+  <ul>
+    <li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-trophy"/></svg><div><h3>She played it</h3><p>Division I outfielder and two-time captain at Penn State.</p></div></li>
+    <li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-board"/></svg><div><h3>She coached it in college</h3><p>14 years as an assistant coach at Pitt.</p></div></li>
+    <li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-cap"/></svg><div><h3>She knows recruiting</h3><p>90+ players helped to play in college.</p></div></li>
+    <li class="rv"><svg class="ic tile" aria-hidden="true"><use href="#i-video"/></svg><div><h3>You take the lesson home</h3><p>Video and notes from your session in your own portal.</p></div></li>
+  </ul>
+</div></section>
+
 <section class="skills" id="train"><div class="wrap">
   <div class="rv">
     <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Instruction</div>
@@ -405,7 +423,7 @@ footer img{height:64px;margin:0 auto 14px}
 
 <section class="portal" id="portal"><div class="wrap">
   <div class="rv phead">
-    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>What sets Gina apart</div>
+    <div class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Athlete portal</div>
     <h2>Training that doesn't end when the lesson does.</h2>
     <p class="lead">Every athlete gets a private portal with video and notes from their own lessons. <strong>Most trainers don't offer this.</strong></p>
   </div>
