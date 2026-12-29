@@ -114,6 +114,9 @@ h1 .v{color:var(--volt)}
 .kind{color:var(--volt)!important;font-weight:800;font-size:14px!important;margin-bottom:6px}
 .panel .rv p+p{margin-top:10px}
 .recruit{margin-top:24px;padding:30px 24px;border-radius:26px;background:var(--card);border:1px solid var(--volt)}
+.recruit{display:grid;gap:22px;align-items:center}
+.recruit .pic{aspect-ratio:16/9;margin:0}
+@media(min-width:900px){.recruit{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;padding:32px}}
 .recruit h3{font-size:30px;letter-spacing:-.02em;margin-bottom:8px}
 .recruit p{color:var(--mist);max-width:62ch;margin-bottom:20px}
 .skills .levels{justify-content:flex-start}
@@ -377,9 +380,12 @@ footer img{height:64px;margin:0 auto 14px}
     <div class="rv d1"><svg class="ic tile" aria-hidden="true"><use href="#i-shield"/></svg><h3>Fielding</h3><p class="kind">Individual and small group</p><p>Specializing in outfield technique: fielding, footwork, throwing and more.</p><ul class="tags"><li>Outfield</li><li>Footwork</li><li>Throwing</li></ul></div>
   </article>
   <div class="recruit rv">
+    <div class="pic whole"><img src="assets/images/gina-recruit.jpg" alt="Gina talking with a player and her parents about recruiting" width="1600" height="900" loading="lazy"></div>
+    <div>
     <svg class="ic tile" aria-hidden="true"><use href="#i-cap"/></svg><h3>Recruiting consulting</h3>
     <p>As your recruiting advocate, Gina uses her experience as a recruiter and coach to guide you through the complex process of getting recruited. She has helped numerous players earn athletic scholarships and live out their dream of playing at the next level.</p>
     <a class="btn" href="mailto:gina@gfuchselite.com?subject=Recruiting%20services&amp;body=Hi%20Gina%2C%0A%0AAthlete%20name%3A%20%0AGrad%20year%3A%20%0APosition(s)%3A%20%0AQuestions%3A%20">Request recruiting info</a>
+    </div>
   </div>
 </div></section>
 
