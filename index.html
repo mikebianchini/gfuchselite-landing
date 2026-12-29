@@ -103,6 +103,11 @@ h1 .v{color:var(--volt)}
 .stats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
 .stats li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px}
 .stats b{display:block;font-size:clamp(26px,6vw,36px);font-weight:800;color:var(--volt);line-height:1.1}
+.stats b{font-variant-numeric:tabular-nums}
+.js .hero-stats li{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.hero-stats li::after{content:"";display:block;height:3px;border-radius:3px;background:var(--volt);margin-top:10px;transform-origin:left;transition:transform 1.6s var(--ease)}
+.js .hero-stats li::after{transform:scaleX(0)}
+.js .hero-stats li.go{opacity:1;transform:none}.js .hero-stats li.go::after{transform:scaleX(1)}
 .stats span{display:block;font-size:13px;line-height:1.35;color:var(--mist);margin-top:4px}
 .kind{color:var(--volt)!important;font-weight:800;font-size:14px!important;margin-bottom:6px}
 .panel .rv p+p{margin-top:10px}
@@ -217,6 +222,7 @@ footer img{height:64px;margin:0 auto 14px}
 .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv,.js .hero-stats li{opacity:1;transform:none}.js .hero-stats li::after{transform:none}
   .js .rv{opacity:1;transform:none}.statement .w{opacity:1}
 }
 @media(hover:hover){.direct a:hover{border-color:var(--volt)}}
@@ -477,6 +483,20 @@ footer img{height:64px;margin:0 auto 14px}
   addEventListener('scroll',req,{passive:true}); addEventListener('resize',req); frame();
 
   // reveal on scroll
+  // Hero numbers count up once, one tile after another. The HTML holds the real values.
+  $$('.hero-stats li').forEach(function(li,i){
+    var b=li.querySelector('b'), m=b.textContent.match(/^(\d+)(.*)$/);
+    if(reduce || !m){ li.classList.add('go'); return; }
+    var end=+m[1], suf=m[2], t0;
+    b.textContent='0'+suf;
+    function step(t){
+      t0=t0||t; var k=Math.min((t-t0)/1600,1);
+      b.textContent=Math.round(end*(1-Math.pow(1-k,3)))+suf;
+      if(k<1) requestAnimationFrame(step);
+    }
+    setTimeout(function(){ li.classList.add('go'); requestAnimationFrame(step); }, 500+i*180);
+  });
+
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
     $$('.rv').forEach(function(el){io.observe(el)});
