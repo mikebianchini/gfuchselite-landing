@@ -104,6 +104,8 @@ h1 .v{color:var(--volt)}
 .stats li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px}
 .stats b{display:block;font-size:clamp(26px,6vw,36px);font-weight:800;color:var(--volt);line-height:1.1}
 .stats b{font-variant-numeric:tabular-nums}
+.hero-stats li{display:flex;flex-direction:column}.hero-stats li::after{flex:none}
+.hero-stats span{margin-bottom:auto}
 .js .hero-stats li{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
 .hero-stats li::after{content:"";display:block;height:3px;border-radius:3px;background:var(--volt);margin-top:10px;transform-origin:left;transition:transform 1.6s var(--ease)}
 .js .hero-stats li::after{transform:scaleX(0)}
