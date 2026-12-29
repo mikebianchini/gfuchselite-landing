@@ -132,10 +132,19 @@ h1 .v{color:var(--volt)}
 
 /* statement lit by scroll */
 .statement{padding:clamp(80px,14vw,170px) 0}
-.statement p{font-size:clamp(26px,4.2vw,52px);font-weight:800;line-height:1.08;letter-spacing:-.03em;max-width:20ch}
+#stmt{font-size:clamp(26px,4.2vw,52px);font-weight:800;line-height:1.08;letter-spacing:-.03em;max-width:20ch}
 .statement .w{opacity:.45;transition:opacity .25s,color .25s}
 .statement .w.on{opacity:1}
 .statement .w.v.on{color:var(--volt)}
+.stmtgrid{display:grid;gap:26px;align-items:center}
+.stmt-sub{margin-top:18px}
+.ball{width:96px;filter:drop-shadow(0 0 34px rgba(213,255,95,.35))}
+.ball svg{display:block;width:100%;height:auto}
+.ball .seam{stroke:#C8313A;stroke-width:2.5;stroke-linecap:round}
+.ball .stitch{stroke:#C8313A;stroke-width:3.2;stroke-linecap:round}
+.js .ball.rv{opacity:0;transform:translateX(-70px) rotate(-200deg);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.js .ball.rv.in{opacity:1;transform:none}
+@media(min-width:860px){.stmtgrid{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:64px}.ball{order:2;width:100%}.js .ball.rv:not(.in){transform:translateX(120px) rotate(220deg)}}
 
 /* skills */
 .skills{padding:20px 0 40px}
@@ -235,7 +244,7 @@ footer img{height:64px;margin:0 auto 14px}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .rv,.js .hero-stats li{opacity:1;transform:none}.js .hero-stats li::after{transform:none}
-  .js .rv{opacity:1;transform:none}.statement .w{opacity:1}
+  .js .rv,.js .ball.rv,.js .ball.rv:not(.in){opacity:1;transform:none;transition:none}.statement .w{opacity:1}
 }
 @media(hover:hover){.direct a:hover{border-color:var(--volt)}}
 .direct a:focus-visible,.flinks a:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
@@ -248,7 +257,7 @@ footer img{height:64px;margin:0 auto 14px}
 /* mobile section polish */
 @media(max-width:819px){
  .statement{padding:40px 0 24px}
- .statement p{font-size:clamp(26px,7.4vw,34px);line-height:1.06;max-width:none}
+ #stmt{font-size:clamp(30px,8.4vw,40px);line-height:1.06;max-width:none}
  .skills h2{font-size:clamp(34px,10vw,44px);letter-spacing:-.04em;line-height:1}
  .panel{gap:12px;padding:16px 0}
  .pic{aspect-ratio:16/10;border-radius:24px}
@@ -312,8 +321,12 @@ footer img{height:64px;margin:0 auto 14px}
   <span>Hitting</span><span class="f">Slapping</span><span>Fielding</span>
 </div></div>
 
-<section class="statement"><div class="wrap">
-  <p id="stmt">Built for players who want the edge when the game is <em style="font-style:normal" class="v">on the line.</em></p>
+<section class="statement"><div class="wrap stmtgrid">
+  <div class="ball rv" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none"><defs><radialGradient id="ballg" cx="36%" cy="30%" r="75%"><stop offset="0" stop-color="#F4FFC2"/><stop offset=".45" stop-color="#D5FF5F"/><stop offset="1" stop-color="#8FB51E"/></radialGradient></defs><circle cx="100" cy="100" r="94" fill="url(#ballg)"/><path class="seam" d="M52 22C90 62 90 138 52 178"/><path class="seam" d="M148 22C110 62 110 138 148 178"/><path class="stitch" d="M57.4 28.3l-10.2 1.6M57.4 28.3l4.0 -9.5M65.7 40.7l-10.3 0.1M65.7 40.7l5.4 -8.8M72.2 54.4l-10.2 -1.4M72.2 54.4l6.6 -7.9M76.8 69.1l-9.9 -2.7M76.8 69.1l7.5 -7.0M79.6 84.4l-9.5 -3.9M79.6 84.4l8.3 -6.0M80.5 100.0l-9.0 -5.0M80.5 100.0l9.0 -5.0M79.6 115.6l-8.3 -6.0M79.6 115.6l9.5 -3.9M76.8 130.9l-7.5 -7.0M76.8 130.9l9.9 -2.7M72.2 145.6l-6.6 -7.9M72.2 145.6l10.2 -1.4M65.7 159.3l-5.4 -8.8M65.7 159.3l10.3 0.1M57.4 171.7l-4.0 -9.5M57.4 171.7l10.2 1.6"/><path class="stitch" d="M142.6 28.3l-4.0 -9.5M142.6 28.3l10.2 1.6M134.3 40.7l-5.4 -8.8M134.3 40.7l10.3 0.1M127.8 54.4l-6.6 -7.9M127.8 54.4l10.2 -1.4M123.2 69.1l-7.5 -7.0M123.2 69.1l9.9 -2.7M120.4 84.4l-8.3 -6.0M120.4 84.4l9.5 -3.9M119.5 100.0l-9.0 -5.0M119.5 100.0l9.0 -5.0M120.4 115.6l-9.5 -3.9M120.4 115.6l8.3 -6.0M123.2 130.9l-9.9 -2.7M123.2 130.9l7.5 -7.0M127.8 145.6l-10.2 -1.4M127.8 145.6l6.6 -7.9M134.3 159.3l-10.3 0.1M134.3 159.3l5.4 -8.8M142.6 171.7l-10.2 1.6M142.6 171.7l4.0 -9.5"/></svg></div>
+  <div>
+    <p id="stmt">Big moments are <em style="font-style:normal" class="v">won in practice.</em></p>
+    <p class="lead stmt-sub rv">Gina trains players to stay calm, compete and come through when the game is on the line.</p>
+  </div>
 </div></section>
 
 <section class="meet"><div class="wrap meetgrid">
@@ -493,8 +506,8 @@ footer img{height:64px;margin:0 auto 14px}
     if(!reduce && y<innerHeight*1.2){
       hbg.style.transform='translate3d(0,'+(y*.25)+'px,0) scale('+(1+y/4000)+')';
     }
-    var r2=stmt.getBoundingClientRect(), start=innerHeight*.85, end=innerHeight*.35;
-    var prog=Math.min(1,Math.max(0,(start-r2.top)/((start-end)+r2.height*.6)));
+    var r2=stmt.getBoundingClientRect(), start=innerHeight*.9, end=innerHeight*.55;
+    var prog=Math.min(1,Math.max(0,(start-r2.top)/(start-end)));
     var lit=Math.round(prog*words.length);
     words.forEach(function(w,i){ w.classList.toggle('on', reduce || i<lit); });
   }
