@@ -66,8 +66,8 @@ header nav .btn.ghost:hover{background:var(--volt);color:var(--obsidian);box-sha
 
 /* hero */
 .hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:var(--obsidian)}
-.hero-bg{position:absolute;inset:-6% 0 -6%;background:url(assets/images/gina-hero.jpg) 24% 30%/cover;z-index:-2;will-change:transform;animation:zoom 2.4s var(--ease) both}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 50% at 78% 30%,rgba(213,255,95,.16),transparent 70%),linear-gradient(180deg,rgba(1,1,1,.25) 0%,rgba(1,1,1,.35) 35%,rgba(1,1,1,.96) 100%)}
+.hero-bg{position:absolute;inset:-6% 0 -6%;background:url(assets/images/gina-hero-right.jpg) 76% 30%/cover;z-index:-2;will-change:transform;animation:zoom 2.4s var(--ease) both}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 50% at 22% 30%,rgba(213,255,95,.16),transparent 70%),linear-gradient(180deg,rgba(1,1,1,.25) 0%,rgba(1,1,1,.35) 35%,rgba(1,1,1,.96) 100%)}
 @keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
 .hero .wrap{padding-top:140px;padding-bottom:64px;width:100%}
 h1{font-size:clamp(40px,8vw,104px);font-weight:800;line-height:.92;letter-spacing:-.045em;margin:14px 0 24px}
@@ -162,8 +162,9 @@ h1 .v{color:var(--volt)}
 .step.feat{border-color:var(--volt)}.step.feat h3{color:var(--volt)}
 
 /* hero layout */
-.hero-bg{background-position:24% 30%}@media(min-width:900px){.hero-bg{background-position:50% 28%}}
-.hero .wrap>*{max-width:100%}@media(min-width:900px){.hero .wrap>*{margin-left:40%;max-width:60%}.hero .wrap{padding-left:24px}}
+.hero-bg{background-position:76% 30%}@media(min-width:900px){.hero-bg{background-position:50% 28%}}
+.hero-bg{top:36px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 80px);mask-image:linear-gradient(180deg,transparent,#000 80px)}
+.hero .wrap>*{max-width:100%}@media(min-width:900px){.hero .wrap>*{max-width:60%}}
 
 /* pricing */
 .pricing{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
