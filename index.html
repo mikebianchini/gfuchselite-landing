@@ -167,6 +167,16 @@ h1 .v{color:var(--volt)}
 .hero-bg{background-position:24% 30%}@media(min-width:900px){.hero-bg{background-position:50% 28%}}
 .hero .wrap>*{max-width:100%}@media(min-width:900px){.hero .wrap>*{margin-left:40%;max-width:60%}.hero .wrap{padding-left:24px}}
 
+/* pricing */
+.pricing{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
+.prices{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.prices li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px}
+.prices h3{grid-column:1;font-size:19px;letter-spacing:-.02em;line-height:1.25}
+.prices p{grid-column:1;color:var(--mist);font-size:14px;margin-top:2px}
+.prices b{grid-column:2;grid-row:1/3;font-size:34px;font-weight:800;color:var(--volt);font-variant-numeric:tabular-nums}
+.price-note{margin-top:14px}
+@media(min-width:760px){.prices{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+
 /* camps & meet */
 .camps{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
 .campgrid,.psu{display:grid;gap:12px;margin-top:28px}
@@ -405,6 +415,15 @@ footer img{height:64px;margin:0 auto 14px}
     <figure class="rv d2"><img src="assets/images/camp-drill.jpg" alt="Gina running a hitting drill on a softball field" width="1200" height="900" loading="lazy"></figure>
   </div>
   <div class="cta camp-cta rv"><a class="btn mag" href="mailto:gina@gfuchselite.com?subject=Camps%20and%20clinics&amp;body=Hi%20Gina%2C%0A%0AAthlete%20name%3A%20%0AAge%20%2F%20grad%20year%3A%20%0ASkills%20of%20interest%3A%20">Ask about camps and clinics</a></div>
+</div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+  <div class="rv">
+    <div class="eyebrow">Pricing</div>
+    <h2>Lesson rates.</h2>
+  </div>
+  <ul class="prices"><li class="rv"><h3>30 min individual lesson</h3><p>One on one with Gina</p><b>$70</b></li><li class="rv d1"><h3>1 hour individual lesson</h3><p>For approved athletes</p><b>$140</b></li><li class="rv d2"><h3>Small group hitting</h3><p>1 hour, per athlete</p><b>$60</b></li><li class="rv"><h3>Small group slapping</h3><p>1 hour, per athlete</p><b>$60</b></li></ul>
+  <p class="fine price-note rv">2027 rates. Pay by cash or card. Card payments add a processing fee.</p>
 </div></section>
 
 <section class="where" id="locations"><div class="wrap rv">
