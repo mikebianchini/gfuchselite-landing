@@ -138,7 +138,7 @@ h1 .v{color:var(--volt)}
 
 /* steps */
 .how{padding:clamp(72px,11vw,140px) 0}
-.steps{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.steps{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .step{position:relative;padding:30px 26px 34px;border-radius:26px;background:var(--card);border:1px solid var(--line);overflow:hidden}
 .step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--volt);color:var(--obsidian);font-weight:800;margin-bottom:18px}
 .step h3{font-size:24px;letter-spacing:-.02em;margin-bottom:8px}
@@ -239,6 +239,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
  .step{padding:20px 16px 22px;border-radius:22px}
  .step h3{font-size:18px;line-height:1.15}
  .step p{font-size:14px;line-height:1.45}
+ .step.bill{grid-column:1/-1}
  .book .cta .btn.ghost{background:transparent;color:var(--volt);border:1.5px solid var(--volt);min-height:44px;padding:0 22px;font-size:15px;box-shadow:none}
 }
 /* phone: shorter page */
@@ -403,8 +404,7 @@ input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,
     <div class="step wide feat rv"><span class="glow"></span><h3>Video from your session</h3><p>Gina shares clips from your session straight to your portal, so you can watch your swing again and see exactly what to work on.</p></div>
     <div class="step rv"><span class="glow"></span><h3>Session recaps</h3><p>Notes, drills and homework from each session.</p></div>
     <div class="step rv d1"><span class="glow"></span><h3>Your schedule</h3><p>See upcoming and past sessions. Book, cancel or reschedule right from your phone.</p></div>
-    <div class="step rv d2"><span class="glow"></span><h3>Message Gina</h3><p>Ask a question or send an update. The whole conversation stays in one thread.</p></div>
-    <div class="step rv d3"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due, pay online by card and pull up receipts.</p></div>
+    <div class="step bill rv d2"><span class="glow"></span><h3>Billing &amp; receipts</h3><p>See what's due, pay online by card and pull up receipts.</p></div>
     <div class="step wide rv"><span class="glow"></span><h3>HitTrax stat tracking</h3><p>When HitTrax is available, see your hitting numbers from each session and track how they change over time.</p></div>
   </div>
   <p class="fine rv" style="margin-top:24px">Already training with Gina? <a href="https://app.gfuchselite.com/?athlete=1">Athlete sign in</a></p>
